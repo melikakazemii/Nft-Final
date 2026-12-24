@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="assets/icons/Storefront.png" />
+    <link rel="apple-tuch-icone" href="assets/icons/Storefront.png" />
+    <link rel="stylesheet" href="src/css/style.css" />
+    <script type="module" src="src/js/script.js"></script>
+    <script type="module" src="src/js/jquery.js"></script>
+    <title>NFT-Marketplace-Login</title>
+  </head>
+  <body
+    class="bg-darkgray scroll-behavior: smooth selection:bg-action m-0 p-0 transition-all duration-300 selection:text-neutral-100"
+  >
+    <header id="sticky-header" class="font-worksans-sans relative w-full">
+      <div
+        class="flex flex-wrap items-center justify-between px-8 py-4 lg:flex-nowrap lg:px-14 lg:py-5"
+      >
+        <a
+          href="#"
+          id="logo"
+          class="font-spacemono-space flex flex-row items-center gap-2.5 font-bold whitespace-nowrap"
+          ><img src="/assets/icons/Storefront.png" class="size-8" />
+          <h2 class="text-white">NFT Marketplace</h2></a
+        >
+
+        <button
+          id="menu-button"
+          type="button"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Navigation menu"
+          class="lg:hidden"
+        >
+          <img src="public/assets/icons/List.svg" alt="" />
+        </button>
+        <nav
+          id="menu"
+          class="scroll-behavior: smooth hidden w-full flex-col gap-2.5 pt-5 font-semibold text-white lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-8 lg:bg-transparent lg:p-0"
+        >
+          <a
+            href="#Discover-nft"
+            class="hover:bg-action active:bg-action rounded-20 px-5 py-3"
+            >Marketplace</a
+          >
+          <a
+            href="#top-creators"
+            class="hover:bg-action active:bg-action rounded-20 px-5 py-3"
+            >Rankings</a
+          >
+          <a
+            href="#How-works"
+            class="hover:bg-action active:bg-action rounded-20 px-5 py-3"
+            >Connect a wallet</a
+          >
+          <a
+            href="#"
+            class="hover:bg-action active:bg-action bg-action rounded-20 flex flex-row gap-3 px-5 py-3"
+          >
+            <img src="/assets/icons/User.svg" class="size-5" />
+            <span>Sign Up</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main class="font-worksans-sans mx-auto">
+      <section
+        id="hero-login"
+        class="grid items-center md:grid-cols-2 md:gap-10"
+      >
+        <img src="public/assets/img/Image Placeholderrs.png" alt="" />
+        <article id="" class="flex flex-col gap-10 px-8 pt-8 md:px-18">
+          <h2 class="xl:text-51 text-38 font-bold text-neutral-50">
+            Create account
+          </h2>
+          <p class="xl:text-22 text-base text-neutral-200">
+            Welcome! enter your details and start creating, collecting and
+            selling NFTs.
+          </p>
+
+          <form id="signup-form" class="flex flex-col gap-5">
+            <div class="grid gap-3.75">
+              <div class="rounded-20 bg-white">
+                <label class="rounded-20 flex gap-3 px-5 py-4">
+                  <img src="public/assets/icons/User.svg" alt="" />
+                  <input
+                    id="username"
+                    type="text"
+                    name="username"
+                    placeholder="Username"
+                    aria-label="Username"
+                    aria-describedby="name-feedback"
+                    autocomplete="username"
+                    minlength="3"
+                    required
+                  />
+                </label>
+                <p
+                  id="name-feedback"
+                  class="text-sm text-red-300"
+                  aria-live="polite"
+                ></p>
+              </div>
+              <div class="rounded-20 bg-white">
+                <label class="rounded-20 flex gap-3 px-5 py-4">
+                  <img src="public/assets/icons/EnvelopeSimple.svg" alt="" />
+                  <input
+                    id="email"
+                    type="email"
+                    name="email"
+                    placeholder="Email Address"
+                    aria-label="Email Address"
+                    aria-describedby="email-feedback"
+                    autocomplete="email"
+                    required
+                  />
+                </label>
+                <p
+                  id="email-feedback"
+                  class="text-sm text-red-300"
+                  aria-live="polite"
+                ></p>
+              </div>
+              <div class="rounded-20 bg-white">
+                <label class="rounded-20 flex gap-3 px-5 py-4">
+                  <img src="public/assets/icons/LockKey.svg" alt="" />
+                  <input
+                    id="password"
+                    type="password"
+                    name="password"
+                    placeholder="Password"
+                    aria-label="Password"
+                    aria-describedby="password-feedback"
+                    autocomplete="new-password"
+                    minlength="6"
+                    required
+                  />
+                </label>
+                <p
+                  id="password-feedback"
+                  class="text-sm text-red-300"
+                  aria-live="polite"
+                ></p>
+              </div>
+              <div class="rounded-20 bg-white">
+                <label class="rounded-20 flex gap-3 px-5 py-4">
+                  <img src="public/assets/icons/LockKey.svg" alt="" />
+                  <input
+                    id="confirm-password"
+                    type="password"
+                    name="confirmPassword"
+                    placeholder="Confirm Password"
+                    aria-label="Confirm Password"
+                    aria-describedby="confirm-feedback"
+                    autocomplete="new-password"
+                    required
+                  />
+                </label>
+                <p
+                  id="confirm-feedback"
+                  class="text-sm text-red-300"
+                  aria-live="polite"
+                ></p>
+              </div>
+            </div>
+            <button
+              class="rounded-20 action w-full bg-[#a259ff] py-4 disabled:opacity-60"
+              type="submit"
+            >
+              Create account
+            </button>
+            <p
+              id="name-feedback"
+              class="text-sm not-empty:mt-3"
+              role="status"
+            ></p>
+          </form>
+        </article>
+      </section>
+    </main>
+    <footer class="mx-auto w-full bg-[#3b3b3b] bg-cover py-10">
+      <div class="grid items-start gap-8 px-8 pt-10 md:px-18 xl:grid-cols-3">
+        <div
+          class="font-worksans-sans flex flex-col gap-8 text-base text-neutral-300"
+        >
+          <a
+            href="#"
+            id="logo"
+            class="font-spacemono-space flex flex-row items-center gap-2.5 font-bold whitespace-nowrap"
+            ><img src="/assets/icons/Storefront.png" class="size-8" />
+            <h2 class="font-sapacemono text-white">NFT Marketplace</h2></a
+          >
+          <p>NFT marketplace UI created with Anima for Figma.</p>
+          <p>Join our community</p>
+          <div class="flex gap-2.5">
+            <a href="https://discord.com/invite/eQxkYTNxSp"
+              ><img
+                src="public/assets/icons/DiscordLogo.svg"
+                alt="Discord" /></a
+            ><a href="https://www.youtube.com/channel/UCXqr0Ca-b73rU9zcpSBJ5cw"
+              ><img src="public/assets/icons/YoutubeLogo.svg" alt="" /></a
+            ><a href="https://twitter.com/animaapp?lang=en"
+              ><img src="public/assets/icons/TwitterLogo.svg" alt=""
+            /></a>
+            <a href="https://www.instagram.com/animaapp/?hl=en">
+              <img src="public/assets/icons/InstagramLogo.svg" alt=""
+            /></a>
+          </div>
+        </div>
+        <div
+          class="font-worksans-sans flex flex-col gap-8 text-base text-neutral-300 xl:items-center"
+        >
+          <h2 class="font-sapacemono text-22 font-bold text-white">Explore</h2>
+          <a href="#marketplace">Marketplace</a><a href="#rankings">Rankings</a
+          ><a href="how-it-works">Connect a wallet</a>
+        </div>
+        <div
+          class="font-worksans-sans flex flex-col items-start justify-start gap-8 text-base text-neutral-300"
+        >
+          <h2 class="font-sapacemono text-22 font-bold text-white">
+            Join our weekly digest
+          </h2>
+          <p>Get exclusive promotions & updates straight to your inbox.</p>
+          <form class="flex flex-col gap-4 xl:flex-row">
+            <input
+              type="text"
+              class="rounded-20 w-full bg-white px-5 py-4 text-neutral-950 lg:h-15 xl:border-0"
+              type="email"
+              name="email"
+              aria-label="Email for weekly digest"
+              placeholder="Enter Your Email Address"
+              required
+            />
+            <button
+              type="submit"
+              class="bg-action rounded-20 flex items-center justify-center gap-3 px-12 py-4 text-base font-semibold text-neutral-100 md:px-15 xl:-ml-10"
+            >
+              <img src="/assets/icons/EnvelopeSimple.svg" alt="" />
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </div>
+      <p
+        class="mt-7.5 border-t border-[#858584] px-8 pt-[19px] text-[12px]/[13px] text-neutral-200 md:mt-12.25 md:px-18 lg:mt-7.5"
+      >
+        Ⓒ NFT Market. Use this template freely.
+      </p>
+    </footer>
+  </body>
+</html>

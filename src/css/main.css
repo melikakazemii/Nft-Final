@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+@theme {
+  --font-sapacemono: "Space Mono", monospace;
+  --font-worksans-sans: "Work Sans", sans-serif;
+  --color-darkgray: #2b2b2b;
+  --color-action: #a259ff;
+  --color-secondery: #3b3b3b;
+  --color-span: #858584;
+  --radius-20: 20px;
+  --text-22: 22px;
+  --text-38: 38px;
+  --text-28: 28px;
+  --text-12: 12px;
+  --text-51: 51px;
+}
+::selection {
+  @apply bg-action text-neutral-100;
+}
+
+@media (max-width: 767px) {
+  #nft .nft-card:nth-child(n + 2) {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+  #nft .nft-card:nth-child(n + 3) {
+    display: none;
+  }
+}
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2b2b2b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a259ff;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7d3acb;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #a259ff #2b2b2b;
+}
