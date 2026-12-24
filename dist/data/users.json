@@ -5,6 +5,13 @@
       "username": "dexter_morgan",
       "email": "dexter.morgan@gmail.com",
       "password": "Dexter156"
+    },
+
+    {
+      "id": 2,
+      "username": "malika",
+      "email": "kazemimelika2007@gmail.com",
+      "password": "Malika123"
     }
   ]
 }

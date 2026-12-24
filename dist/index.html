@@ -7,15 +7,15 @@
     <link rel="icon" type="image/png" href="assets/icons/Storefront.png" />
     <link rel="apple-tuch-icone" href="assets/icons/Storefront.png" />
     <title>NFT-Marketplace</title>
-    <script type="module" crossorigin src="/assets/index-B4mt2SSL.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-ceOX56ST.css">
+    <script type="module" crossorigin src="/assets/index-CfxOS4CX.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CNJzW7K0.css">
   </head>
   <body
-    class="bg-darkgray selection:bg-action m-0 p-0 transition-all duration-300 selection:text-neutral-100"
+    class="bg-darkgray selection:bg-action m-0 scroll-smooth p-0 transition-all duration-300 selection:text-neutral-100"
   >
-    <header id="sticky-header" class="font-worksans-sans">
+    <header id="sticky-header" class="font-worksans-sans relative w-full">
       <div
-        class="flex items-center justify-between px-8 py-4 md:flex md:items-center md:justify-between md:px-12 md:py-4 xl:flex xl:flex-wrap xl:items-center xl:justify-between xl:px-12 xl:py-5"
+        class="flex flex-wrap items-center justify-between px-8 py-4 lg:flex-nowrap lg:px-14 lg:py-5"
       >
         <a
           href="#"
@@ -24,27 +24,39 @@
           ><img src="/assets/icons/Storefront.png" class="size-8" />
           <h2 class="text-white">NFT Marketplace</h2></a
         >
+
+        <button
+          id="menu-button"
+          type="button"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Navigation menu"
+          class="lg:hidden"
+        >
+          <img src="data:image/svg+xml,%3csvg%20width='32'%20height='32'%20viewBox='0%200%2032%2032'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M4%2016C4%2015.4477%204.44772%2015%205%2015H27C27.5523%2015%2028%2015.4477%2028%2016C28%2016.5523%2027.5523%2017%2027%2017H5C4.44772%2017%204%2016.5523%204%2016Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='white'/%3e%3cpath%20d='M4%208C4%207.44772%204.44772%207%205%207H20C20.5523%207%2021%207.44772%2021%208C21%208.55228%2020.5523%209%2020%209H5C4.44772%209%204%208.55228%204%208Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='white'/%3e%3cpath%20d='M4%2024C4%2023.4477%204.44772%2023%205%2023H20C20.5523%2023%2021%2023.4477%2021%2024C21%2024.5523%2020.5523%2025%2020%2025H5C4.44772%2025%204%2024.5523%204%2024Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='white'/%3e%3c/svg%3e" alt="" />
+        </button>
         <nav
-          class="flex cursor-pointer flex-wrap gap-2.5 text-base font-semibold text-white transition-all duration-300 xl:px-5 xl:py-3"
+          id="menu"
+          class="scroll-behavior: smooth hidden w-full flex-col gap-2.5 pt-5 font-semibold text-white lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-8 lg:bg-transparent lg:p-0"
         >
           <a
-            href="#"
-            class="hover:bg-action active:bg-action rounded-[20px] px-5 py-3"
+            href="#Discover-nft"
+            class="hover:bg-action active:bg-action rounded-20 px-5 py-3"
             >Marketplace</a
           >
           <a
-            href="#"
-            class="hover:bg-action active:bg-action rounded-[20px] px-5 py-3"
+            href="#top-creators"
+            class="hover:bg-action active:bg-action rounded-20 px-5 py-3"
             >Rankings</a
           >
           <a
-            href="#"
-            class="hover:bg-action active:bg-action rounded-[20px] px-5 py-3"
+            href="#How-works"
+            class="hover:bg-action active:bg-action rounded-20 px-5 py-3"
             >Connect a wallet</a
           >
           <a
-            href="#"
-            class="hover:bg-action active:bg-action flex flex-row gap-3 rounded-[20px] px-5 py-3"
+            href="login.html"
+            class="hover:bg-action active:bg-action bg-action rounded-20 flex flex-row gap-3 px-5 py-3"
           >
             <img src="/assets/icons/User.svg" class="size-5" />
             <span>Sign Up</span>
@@ -72,7 +84,7 @@
         </div>
 
         <figure
-          class="bg-secondery overflow-hidden rounded-[20px] xl:row-span-2 xl:w-full"
+          class="bg-secondery rounded-20 row-span-2 overflow-hidden xl:w-full"
         >
           <img
             src="/assets/Image%20Placeholder-B-cLpowD.png"
@@ -93,15 +105,15 @@
         </figure>
 
         <div class="flex flex-col gap-8 xl:gap-8">
-          <button
-            id="get-buttom"
+          <a
+            href="login.html"
             class="bg-action hover:bg-action/85 flex w-full justify-center gap-3 rounded-[20px] py-5 md:w-fit md:px-12 xl:px-12"
           >
-            <img src="/assets/icons/RocketLaunch.svg" />
+            <img src="data:image/svg+xml,%3csvg%20width='20'%20height='20'%20viewBox='0%200%2020%2020'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M6.17053%2012.4491C6.28055%2012.7763%206.10451%2013.1307%205.77734%2013.2407C4.71792%2013.597%204.15489%2014.4863%203.85373%2015.3907C3.73414%2015.7498%203.66189%2016.0955%203.61848%2016.3814C3.90434%2016.338%204.25006%2016.2657%204.60917%2016.1461C5.51355%2015.845%206.4029%2015.2819%206.75916%2014.2225C6.86918%2013.8954%207.2236%2013.7193%207.55078%2013.8293C7.87795%2013.9394%208.05399%2014.2938%207.94396%2014.621C7.4096%2016.21%206.08801%2016.9712%205.00411%2017.3321C4.45655%2017.5144%203.94395%2017.6045%203.5698%2017.6493C3.38182%2017.6719%203.22641%2017.6833%203.116%2017.6891C3.06074%2017.692%203.01658%2017.6936%202.98505%2017.6943C2.96928%2017.6947%202.95666%2017.6949%202.94737%2017.6951L2.93596%2017.6952L2.93217%2017.6952L2.93077%2017.6952L2.93019%2017.6952C2.92993%2017.6952%202.92969%2017.6952%202.92969%2017.0702C2.30469%2017.0702%202.30469%2017.0699%202.30469%2017.0697L2.30469%2017.0691L2.30469%2017.0677L2.30471%2017.0639L2.30481%2017.0525C2.30493%2017.0432%202.30514%2017.0306%202.30553%2017.0148C2.30631%2016.9833%202.30782%2016.9391%202.31072%2016.8839C2.31653%2016.7735%202.32797%2016.618%202.35052%2016.4301C2.3954%2016.0559%202.48542%2015.5433%202.66776%2014.9958C3.0287%2013.9119%203.78989%2012.5903%205.37891%2012.0559C5.70608%2011.9459%206.0605%2012.1219%206.17053%2012.4491ZM2.92969%2017.0702H2.30469C2.30469%2017.4154%202.58451%2017.6952%202.92969%2017.6952V17.0702Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='white'/%3e%3cpath%20d='M16.5462%203.454C15.8207%203.34937%2014.035%203.30996%2012.2075%205.13747L7.34476%2010.0002L9.99994%2012.6554L14.8627%207.79265C16.6902%205.96514%2016.6508%204.17945%2016.5462%203.454ZM16.7274%202.21721C15.7297%202.07276%2013.5057%202.07151%2011.3236%204.25359L6.01893%209.55827C5.90172%209.67548%205.83588%209.83446%205.83588%2010.0002C5.83588%2010.166%205.90172%2010.3249%206.01893%2010.4422L9.558%2013.9812C9.80208%2014.2253%2010.1978%2014.2253%2010.4419%2013.9812L15.7466%208.67653C17.9286%206.49445%2017.9274%204.27046%2017.7829%203.27276C17.7464%203.00574%2017.6234%202.75797%2017.4328%202.56734C17.2422%202.37671%2016.9944%202.25376%2016.7274%202.21721Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='white'/%3e%3cpath%20d='M14.4219%208.49243C14.7671%208.49243%2015.0469%208.77225%2015.0469%209.11743V14.1643L15.0468%2014.1732C15.0421%2014.5015%2014.9085%2014.8147%2014.6749%2015.0452L12.1526%2017.5753C11.9925%2017.7352%2011.792%2017.8486%2011.5724%2017.9035C11.3529%2017.9584%2011.1225%2017.9527%2010.906%2017.8869C10.6895%2017.8212%2010.4948%2017.6978%2010.3429%2017.5301C10.1911%2017.3625%2010.0875%2017.1569%2010.0433%2016.9351C10.0433%2016.935%2010.0434%2016.9353%2010.0433%2016.9351L9.38719%2013.6622C9.31934%2013.3237%209.5387%2012.9944%209.87714%2012.9265C10.2156%2012.8587%2010.545%2013.078%2010.6128%2013.4165L11.2692%2016.6909L13.7969%2014.1554V9.11743C13.7969%208.77225%2014.0767%208.49243%2014.4219%208.49243Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='white'/%3e%3cpath%20d='M5.82698%204.95307L5.83588%204.953H10.8828C11.2279%204.953%2011.5078%205.23282%2011.5078%205.578C11.5078%205.92318%2011.2279%206.203%2010.8828%206.203H5.84472L5.83967%206.20816L5.83964%206.20813L3.30933%208.73063L3.3103%208.73082L6.58373%209.38707C6.92218%209.45492%207.14154%209.78429%207.07369%2010.1227C7.00584%2010.4612%206.67647%2010.6805%206.33803%2010.6127L3.06556%209.95663C3.06537%209.95659%203.06518%209.95655%203.065%209.95652C2.84325%209.91232%202.63764%209.8088%202.47006%209.65699C2.30235%209.50504%202.17903%209.31042%202.11327%209.09387C2.04751%208.87733%202.04176%208.647%202.09665%208.42745C2.15154%208.2079%202.265%208.00737%202.42493%207.84725L2.42587%207.84631L2.42587%207.84632L4.95498%205.32502C5.18549%205.09139%205.49869%204.95774%205.82698%204.95307Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='white'/%3e%3c/svg%3e" />
             <span class="text-base font-semibold text-neutral-100"
               >Get Started</span
             >
-          </button>
+          </a>
           <div class="grid grid-cols-3 gap-8">
             <div>
               <h4
@@ -238,14 +250,14 @@
           class="from-action via-action/35 absolute inset-0 bg-gradient-to-t to-transparent"
         ></div>
         <div
-          class="relative z-10 grid min-h-[640px] grid-cols-1 content-end gap-8 px-8 md:max-w-7xl md:grid-cols-[1fr_auto] md:grid-rows-[auto_auto] md:items-end md:px-18"
+          class="relative z-10 mx-auto grid min-h-[640px] grid-cols-1 content-end gap-8 px-8 pb-10 md:max-w-7xl md:grid-cols-[1fr_auto] md:grid-rows-[auto_auto] md:items-end md:px-18 md:pb-15"
         >
           <div class="font-worksans-sans flex flex-col gap-8">
             <button
               class="rounded-20 flex w-fit gap-3 bg-[#3b3b3b] px-5 py-2.5 text-base font-normal text-neutral-200"
             >
               <img
-                src="/assets/Avatar%20Placeholder2-Dod4_K1I.png"
+                src="/assets/Asset%2012%202-Dod4_K1I.png"
                 alt=""
                 class="size-6 object-cover"
               />
@@ -288,6 +300,193 @@
           </a>
         </div>
       </section>
+      <section
+        id="How-works"
+        class="font-worksans-sans mx-auto flex flex-col gap-10 px-8 py-10 md:px-18 xl:max-w-7xl xl:py-20"
+      >
+        <div>
+          <h3 class="text-28 xl:text-38 font-semibold text-neutral-100">
+            How it works
+          </h3>
+
+          <p class="xl:text-22 text-base font-normal text-neutral-300">
+            Find out how to get started
+          </p>
+        </div>
+        <div id="works" class="grid grid-cols-1 gap-5 md:grid-cols-3 xl:gap-8">
+          <article
+            class="rounded-20 flex flex-row items-center gap-5 bg-[#3b3b3b] p-5 md:flex-col md:px-8 md:pt-2.5 md:pb-8"
+          >
+            <img
+              src="public/assets/img/Setup Wallet Icon.png "
+              alt=""
+              class="size-25 md:size-40 xl:size-63"
+            />
+            <div class="md:text-center">
+              <h5 class="xl:text-22 text-base font-semibold text-neutral-100">
+                Setup Your wallet
+              </h5>
+              <p class="text-12 font-normal text-neutral-300 xl:text-base">
+                Set up your wallet of choice. Connect it to the Animarket by
+                clicking the wallet icon in the top right corner
+              </p>
+            </div>
+          </article>
+          <article
+            class="rounded-20 flex flex-row items-center gap-5 bg-[#3b3b3b] p-5 md:flex-col md:px-8 md:pt-2.5 md:pb-8"
+          >
+            <img
+              src="/assets/Create%20Collection%20Icon-BSuLfCCa.png"
+              alt=""
+              class="size-25 md:size-40 xl:size-63"
+            />
+            <div class="md:text-center">
+              <h5 class="xl:text-22 text-base font-semibold text-neutral-100">
+                Create Collection
+              </h5>
+              <p class="text-12 font-normal text-neutral-300 xl:text-base">
+                Upload your work and setup your collection. Add a description,
+                social links and floor price.
+              </p>
+            </div>
+          </article>
+          <article
+            class="rounded-20 flex flex-row items-center gap-5 bg-[#3b3b3b] p-5 md:flex-col md:px-8 md:pt-2.5 md:pb-8"
+          >
+            <img
+              src="/assets/Start%20Earning%20Icon-CxYj4QrQ.png"
+              alt=""
+              class="size-25 md:size-40 xl:size-63"
+            />
+            <div class="md:text-center">
+              <h5 class="xl:text-22 text-base font-semibold text-neutral-100">
+                Start Earning
+              </h5>
+              <p class="text-12 font-normal text-neutral-300 xl:text-base">
+                Choose between auctions and fixed-price listings. Start earning
+                by selling your NFTs or trading others.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section
+        id="weekly"
+        class="font-worksans-sans mx-auto px-8 py-10 md:max-w-7xl md:px-18 xl:py-20"
+      >
+        <div
+          class="rounded-20 grid grid-cols-1 items-center justify-center gap-8 md:grid-cols-2 md:gap-y-20 md:bg-[#3b3b3b] xl:p-15 xl:px-40"
+        >
+          <img
+            src="/assets/Photo-DlCaAxcH.png"
+            alt=""
+            class="row-span-2 object-cover"
+          />
+          <div class="flex flex-col gap-2.5 md:px-10">
+            <h3 class="xl:text-38 text-28 font-bold text-neutral-100">
+              Join our weekly digest
+            </h3>
+            <p class="text-22 text-neutral-300">
+              Get exclusive promotions & updates straight to your inbox.
+            </p>
+          </div>
+          <form class="flex flex-col gap-4 md:flex-col md:p-10 xl:flex-row">
+            <input
+              type="text"
+              class="rounded-20 bg-white px-5 py-4 lg:h-15 xl:border-0"
+              type="email"
+              name="email"
+              aria-label="Email for weekly digest"
+              placeholder="Enter Your Email Address"
+              required
+            />
+            <button
+              type="submit"
+              class="bg-action rounded-20 flex items-center justify-center gap-3 px-12 py-4 text-base font-semibold text-neutral-100 md:px-15 xl:-ml-10"
+            >
+              <img src="/assets/icons/EnvelopeSimple.svg" alt="" />
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </section>
     </main>
+    <footer class="mx-auto w-full bg-[#3b3b3b] bg-cover py-10">
+      <div class="grid items-start gap-8 px-8 pt-10 md:px-18 xl:grid-cols-3">
+        <div
+          class="font-worksans-sans flex flex-col gap-8 text-base text-neutral-300"
+        >
+          <a
+            href="#"
+            id="logo"
+            class="font-spacemono-space flex flex-row items-center gap-2.5 font-bold whitespace-nowrap"
+            ><img src="/assets/icons/Storefront.png" class="size-8" />
+            <h2 class="font-sapacemono text-white">NFT Marketplace</h2></a
+          >
+          <p>NFT marketplace UI created with Anima for Figma.</p>
+          <p>Join our community</p>
+          <div class="flex gap-2.5">
+            <a href="https://discord.com/invite/eQxkYTNxSp"
+              ><img
+                src="/assets/DiscordLogo-CmdF7Kjb.svg"
+                alt="Discord" /></a
+            ><a href="https://www.youtube.com/channel/UCXqr0Ca-b73rU9zcpSBJ5cw"
+              ><img src="data:image/svg+xml,%3csvg%20width='32'%20height='32'%20viewBox='0%200%2032%2032'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M13.5281%2011.1183C13.8533%2010.9443%2014.2478%2010.9634%2014.5547%2011.168L20.5547%2015.168C20.8329%2015.3534%2021%2015.6656%2021%2016C21%2016.3344%2020.8329%2016.6466%2020.5547%2016.8321L14.5547%2020.8321C14.2478%2021.0366%2013.8533%2021.0557%2013.5281%2020.8817C13.203%2020.7077%2013%2020.3688%2013%2020V12C13%2011.6312%2013.203%2011.2923%2013.5281%2011.1183ZM15%2013.8685V18.1315L18.1972%2016L15%2013.8685Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='%23858584'/%3e%3cpath%20d='M15.9985%205.04985L15.9816%205.0498L15.9188%205.04983C15.8643%205.04996%2015.785%205.05035%2015.6831%205.05143C15.4794%205.05359%2015.1856%205.0585%2014.8206%205.06945C14.0912%205.09135%2013.0746%205.13749%2011.9237%205.23466C9.64733%205.42685%206.74928%205.82571%204.51808%206.67823L4.50338%206.68398C4.06511%206.85941%203.6742%207.13539%203.36218%207.48966C3.05016%207.84393%202.82577%208.26657%202.70711%208.7235L2.70614%208.72726C2.39473%209.94582%202%2012.2055%202%2015.9999C2%2019.7942%202.39473%2022.0539%202.70614%2023.2725L2.70711%2023.2762C2.82577%2023.7332%203.05016%2024.1558%203.36218%2024.5101C3.6742%2024.8643%204.06511%2025.1403%204.50338%2025.3157L4.51808%2025.3215C6.74928%2026.174%209.64733%2026.5729%2011.9237%2026.7651C13.0746%2026.8622%2014.0912%2026.9084%2014.8206%2026.9303C15.1856%2026.9412%2015.4794%2026.9461%2015.6831%2026.9483C15.785%2026.9494%2015.8643%2026.9498%2015.9188%2026.9499L15.9816%2026.9499L15.9985%2026.9499H16.0015L16.0184%2026.9499L16.0812%2026.9499C16.1357%2026.9498%2016.215%2026.9494%2016.3169%2026.9483C16.5206%2026.9461%2016.8144%2026.9412%2017.1794%2026.9303C17.9088%2026.9084%2018.9254%2026.8622%2020.0763%2026.7651C22.3527%2026.5729%2025.2507%2026.174%2027.4819%2025.3215L27.4966%2025.3157C27.9349%2025.1403%2028.3258%2024.8643%2028.6378%2024.5101C28.9498%2024.1558%2029.1742%2023.7332%2029.2929%2023.2762L29.2939%2023.2725C29.6053%2022.0539%2030%2019.7942%2030%2015.9999C30%2012.2055%2029.6053%209.94582%2029.2939%208.72726L29.2929%208.7235C29.1742%208.26657%2028.9498%207.84393%2028.6378%207.48966C28.3258%207.13539%2027.9349%206.85941%2027.4966%206.68398L27.4819%206.67823C25.2507%205.82571%2022.3527%205.42685%2020.0763%205.23466C18.9254%205.13749%2017.9088%205.09135%2017.1794%205.06945C16.8144%205.0585%2016.5206%205.05359%2016.3169%205.05143C16.215%205.05035%2016.1357%205.04996%2016.0812%205.04983L16.0184%205.0498L16.0015%205.04985H15.9985ZM15.9947%2024.9499L16.0054%2024.9498L16.0086%2024.9499L16.0217%2024.9499L16.0767%2024.9499C16.1259%2024.9498%2016.1996%2024.9494%2016.2957%2024.9484C16.4877%2024.9464%2016.7686%2024.9417%2017.1194%2024.9312C17.8216%2024.9101%2018.8011%2024.8656%2019.9081%2024.7722C22.1441%2024.5834%2024.8041%2024.2018%2026.7596%2023.4565C26.9044%2023.3974%2027.0336%2023.3056%2027.1369%2023.1882C27.2414%2023.0695%2027.3167%2022.928%2027.3567%2022.7751C27.6203%2021.7429%2028%2019.6529%2028%2015.9999C28%2012.3468%2027.6203%2010.2568%2027.3567%209.22464C27.3167%209.07168%2027.2414%208.9302%2027.1369%208.81154C27.0336%208.69415%2026.9044%208.60233%2026.7596%208.54326C24.8041%207.79791%2022.1441%207.41635%2019.9081%207.22757C18.8011%207.13411%2017.8216%207.08963%2017.1194%207.06855C16.7686%207.05802%2016.4877%207.05336%2016.2957%207.05132C16.1996%207.0503%2016.1259%207.04994%2016.0767%207.04983L16.0217%207.0498L16.0086%207.04983L16.0058%207.04985L15.9946%207.04991L15.9914%207.04983L15.9783%207.0498L15.9233%207.04983C15.8741%207.04994%2015.8004%207.0503%2015.7043%207.05132C15.5123%207.05336%2015.2314%207.05802%2014.8806%207.06855C14.1784%207.08963%2013.1989%207.13411%2012.0919%207.22757C9.8559%207.41635%207.1959%207.79791%205.24039%208.54327C5.09561%208.60234%204.96645%208.69415%204.86306%208.81154C4.75855%208.9302%204.6833%209.07168%204.64331%209.22464C4.37974%2010.2569%204%2012.3468%204%2015.9999C4%2019.6529%204.37973%2021.7429%204.6433%2022.7751C4.68329%2022.928%204.75855%2023.0695%204.86306%2023.1882C4.96645%2023.3056%205.09561%2023.3974%205.24038%2023.4565C7.1959%2024.2018%209.8559%2024.5834%2012.0919%2024.7722C13.1989%2024.8656%2014.1784%2024.9101%2014.8806%2024.9312C15.2314%2024.9417%2015.5123%2024.9464%2015.7043%2024.9484C15.8004%2024.9494%2015.8741%2024.9498%2015.9233%2024.9499L15.9783%2024.9499L15.9914%2024.9499L15.9947%2024.9499Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='%23858584'/%3e%3c/svg%3e" alt="" /></a
+            ><a href="https://twitter.com/animaapp?lang=en"
+              ><img src="data:image/svg+xml,%3csvg%20width='32'%20height='32'%20viewBox='0%200%2032%2032'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M15.9999%2011.0005C15.9999%208.25045%2018.3124%205.96295%2021.0624%206.00045C22.0255%206.01157%2022.9649%206.3006%2023.7676%206.8328C24.5703%207.365%2025.2023%208.11771%2025.5874%209.00045H29.9999L25.9624%2013.038C25.7019%2017.0937%2023.9065%2020.8979%2020.9414%2023.6773C17.9763%2026.4566%2014.064%2028.0025%209.99994%2028.0005C5.99994%2028.0005%204.99994%2026.5005%204.99994%2026.5005C4.99994%2026.5005%208.99994%2025.0005%2010.9999%2022.0005C10.9999%2022.0005%202.99994%2018.0005%204.99994%207.00045C4.99994%207.00045%209.99994%2012.0005%2015.9999%2013.0005V11.0005Z'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%20stroke='%23858584'/%3e%3c/svg%3e" alt=""
+            /></a>
+            <a href="https://www.instagram.com/animaapp/?hl=en">
+              <img src="data:image/svg+xml,%3csvg%20width='32'%20height='32'%20viewBox='0%200%2032%2032'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M16%2012C13.7909%2012%2012%2013.7909%2012%2016C12%2018.2091%2013.7909%2020%2016%2020C18.2091%2020%2020%2018.2091%2020%2016C20%2013.7909%2018.2091%2012%2016%2012ZM10%2016C10%2012.6863%2012.6863%2010%2016%2010C19.3137%2010%2022%2012.6863%2022%2016C22%2019.3137%2019.3137%2022%2016%2022C12.6863%2022%2010%2019.3137%2010%2016Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='%23858584'/%3e%3cpath%20d='M10.5%205.5C7.73858%205.5%205.5%207.73858%205.5%2010.5V21.5C5.5%2024.2614%207.73858%2026.5%2010.5%2026.5H21.5C24.2614%2026.5%2026.5%2024.2614%2026.5%2021.5V10.5C26.5%207.73858%2024.2614%205.5%2021.5%205.5H10.5ZM3.5%2010.5C3.5%206.63401%206.63401%203.5%2010.5%203.5H21.5C25.366%203.5%2028.5%206.63401%2028.5%2010.5V21.5C28.5%2025.366%2025.366%2028.5%2021.5%2028.5H10.5C6.63401%2028.5%203.5%2025.366%203.5%2021.5V10.5Z'%20fill-rule='evenodd'%20clip-rule='evenodd'%20fill='%23858584'/%3e%3cpath%20d='M22.5%2011C23.3284%2011%2024%2010.3284%2024%209.5C24%208.67157%2023.3284%208%2022.5%208C21.6716%208%2021%208.67157%2021%209.5C21%2010.3284%2021.6716%2011%2022.5%2011Z'%20fill='%23858584'/%3e%3c/svg%3e" alt=""
+            /></a>
+          </div>
+        </div>
+        <div
+          class="font-worksans-sans flex flex-col gap-8 text-base text-neutral-300 xl:items-center"
+        >
+          <h2 class="font-sapacemono text-22 font-bold text-white">Explore</h2>
+          <a href="#marketplace">Marketplace</a><a href="#rankings">Rankings</a
+          ><a href="how-it-works">Connect a wallet</a>
+        </div>
+        <div
+          class="font-worksans-sans flex flex-col items-start justify-start gap-8 text-base text-neutral-300"
+        >
+          <h2 class="font-sapacemono text-22 font-bold text-white">
+            Join our weekly digest
+          </h2>
+          <p>Get exclusive promotions & updates straight to your inbox.</p>
+          <form class="flex w-full flex-col gap-4 md:flex-row">
+            <input
+              type="text"
+              class="rounded-20 w-full bg-white px-5 py-4 text-neutral-950 md:w-fit xl:h-15 xl:border-0"
+              type="email"
+              name="email"
+              aria-label="Email for weekly digest"
+              placeholder="Enter Your Email Address"
+              required
+            />
+            <button
+              type="submit"
+              class="bg-action rounded-20 flex w-full items-center justify-center gap-3 px-12 py-4 text-base font-semibold text-neutral-100 md:-ml-10 md:w-fit md:px-15"
+            >
+              <img src="/assets/icons/EnvelopeSimple.svg" alt="" />
+              Subscribe
+            </button>
+          </form>
+        </div>
+      </div>
+      <p
+        class="mt-7.5 border-t border-[#858584] px-8 pt-[19px] text-[12px]/[13px] text-neutral-200 md:mt-12.25 md:px-18 lg:mt-7.5"
+      >
+        Ⓒ NFT Market. Use this template freely.
+      </p>
+    </footer>
+    <button
+      id="back-to-hero"
+      type="button"
+      aria-label="Back to hero"
+      class="bg-action hover:bg-action/15 fixed right-8 bottom-8 z-[99999] hidden size-12 items-center justify-center rounded-full text-2xl font-bold text-white transition-all duration-300 hover:scale-110"
+    >
+      <span class="text-3xl">↑</span>
+    </button>
   </body>
 </html>
