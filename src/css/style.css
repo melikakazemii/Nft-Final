@@ -11,7 +11,6 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-red-300: oklch(80.8% 0.114 19.571);
-    --color-red-500: oklch(63.7% 0.237 25.331);
     --color-green-400: oklch(79.2% 0.209 151.711);
     --color-neutral-50: oklch(98.5% 0 none);
     --color-neutral-100: oklch(97% 0 none);
@@ -32,10 +31,6 @@
     --text-3xl--line-height: calc(2.25 / 1.875);
     --text-4xl: 2.25rem;
     --text-4xl--line-height: calc(2.5 / 2.25);
-    --text-5xl: 3rem;
-    --text-5xl--line-height: 1;
-    --text-6xl: 3.75rem;
-    --text-6xl--line-height: 1;
     --font-weight-normal: 400;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
@@ -58,6 +53,7 @@
     --text-28: 28px;
     --text-12: 12px;
     --text-51: 51px;
+    --text-13: 13px;
   }
 }
 @layer base {
@@ -396,19 +392,8 @@
     --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
-  .scale-x-125 {
-    --tw-scale-x: 125%;
-    scale: var(--tw-scale-x) var(--tw-scale-y);
-  }
-  .scale-x-150 {
-    --tw-scale-x: 150%;
-    scale: var(--tw-scale-x) var(--tw-scale-y);
-  }
   .transform {
     transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
-  }
-  .cursor-pointer {
-    cursor: pointer;
   }
   .resize {
     resize: both;
@@ -533,6 +518,12 @@
   .border-action {
     border-color: var(--color-action);
   }
+  .border-secondery {
+    border-color: var(--color-secondery);
+  }
+  .border-span {
+    border-color: var(--color-span);
+  }
   .bg-\[\#3B3B3B\] {
     background-color: #3B3B3B;
   }
@@ -553,6 +544,12 @@
   }
   .bg-secondery {
     background-color: var(--color-secondery);
+  }
+  .bg-secondery\/50 {
+    background-color: color-mix(in srgb, #3b3b3b 50%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-secondery) 50%, transparent);
+    }
   }
   .bg-white {
     background-color: var(--color-white);
@@ -678,14 +675,6 @@
     font-size: var(--text-4xl);
     line-height: var(--tw-leading, var(--text-4xl--line-height));
   }
-  .text-5xl {
-    font-size: var(--text-5xl);
-    line-height: var(--tw-leading, var(--text-5xl--line-height));
-  }
-  .text-6xl {
-    font-size: var(--text-6xl);
-    line-height: var(--tw-leading, var(--text-6xl--line-height));
-  }
   .text-\[12px\]\/\[13px\] {
     font-size: 12px;
     line-height: 13px;
@@ -718,14 +707,6 @@
   }
   .text-\[28px\] {
     font-size: 28px;
-  }
-  .leading-1 {
-    --tw-leading: var(--spacing);
-    line-height: var(--spacing);
-  }
-  .leading-tight {
-    --tw-leading: var(--leading-tight);
-    line-height: var(--leading-tight);
   }
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
@@ -901,11 +882,14 @@
     .md\:mt-12\.25 {
       margin-top: calc(var(--spacing) * 12.25);
     }
+    .md\:-ml-5 {
+      margin-left: calc(var(--spacing) * -5);
+    }
     .md\:-ml-10 {
       margin-left: calc(var(--spacing) * -10);
     }
-    .md\:flex {
-      display: flex;
+    .md\:-ml-50 {
+      margin-left: calc(var(--spacing) * -50);
     }
     .md\:size-40 {
       width: calc(var(--spacing) * 40);
@@ -913,6 +897,12 @@
     }
     .md\:w-47 {
       width: calc(var(--spacing) * 47);
+    }
+    .md\:w-48 {
+      width: calc(var(--spacing) * 48);
+    }
+    .md\:w-\[425px\] {
+      width: 425px;
     }
     .md\:w-fit {
       width: fit-content;
@@ -944,14 +934,11 @@
     .md\:flex-row {
       flex-direction: row;
     }
-    .md\:items-center {
-      align-items: center;
-    }
     .md\:items-end {
       align-items: flex-end;
     }
-    .md\:justify-between {
-      justify-content: space-between;
+    .md\:justify-center {
+      justify-content: center;
     }
     .md\:gap-5 {
       gap: calc(var(--spacing) * 5);
@@ -961,6 +948,9 @@
     }
     .md\:gap-10 {
       gap: calc(var(--spacing) * 10);
+    }
+    .md\:gap-20 {
+      gap: calc(var(--spacing) * 20);
     }
     .md\:gap-x-25 {
       column-gap: calc(var(--spacing) * 25);
@@ -973,6 +963,9 @@
     }
     .md\:bg-\[\#3b3b3b\] {
       background-color: #3b3b3b;
+    }
+    .md\:bg-secondery {
+      background-color: var(--color-secondery);
     }
     .md\:p-10 {
       padding: calc(var(--spacing) * 10);
@@ -992,14 +985,14 @@
     .md\:px-18 {
       padding-inline: calc(var(--spacing) * 18);
     }
-    .md\:py-4 {
-      padding-block: calc(var(--spacing) * 4);
-    }
     .md\:py-10 {
       padding-block: calc(var(--spacing) * 10);
     }
     .md\:pt-2\.5 {
       padding-top: calc(var(--spacing) * 2.5);
+    }
+    .md\:pt-18 {
+      padding-top: calc(var(--spacing) * 18);
     }
     .md\:pb-8 {
       padding-bottom: calc(var(--spacing) * 8);
@@ -1013,6 +1006,15 @@
     .md\:text-base {
       font-size: var(--text-base);
       line-height: var(--tw-leading, var(--text-base--line-height));
+    }
+    .md\:text-13 {
+      font-size: var(--text-13);
+    }
+    .md\:text-22 {
+      font-size: var(--text-22);
+    }
+    .md\:text-38 {
+      font-size: var(--text-38);
     }
     .md\:text-\[22px\] {
       font-size: 22px;
@@ -1063,14 +1065,8 @@
     }
   }
   @media (width >= 80rem) {
-    .xl\:row-span-2 {
-      grid-row: span 2 / span 2;
-    }
     .xl\:-ml-10 {
       margin-left: calc(var(--spacing) * -10);
-    }
-    .xl\:flex {
-      display: flex;
     }
     .xl\:size-30 {
       width: calc(var(--spacing) * 30);
@@ -1090,6 +1086,12 @@
     .xl\:h-auto {
       height: auto;
     }
+    .xl\:w-80 {
+      width: calc(var(--spacing) * 80);
+    }
+    .xl\:w-\[425px\] {
+      width: 425px;
+    }
     .xl\:w-full {
       width: 100%;
     }
@@ -1108,17 +1110,11 @@
     .xl\:flex-row {
       flex-direction: row;
     }
-    .xl\:flex-wrap {
-      flex-wrap: wrap;
-    }
     .xl\:items-center {
       align-items: center;
     }
     .xl\:items-start {
       align-items: flex-start;
-    }
-    .xl\:justify-between {
-      justify-content: space-between;
     }
     .xl\:gap-5 {
       gap: calc(var(--spacing) * 5);
@@ -1139,9 +1135,6 @@
     .xl\:p-15 {
       padding: calc(var(--spacing) * 15);
     }
-    .xl\:px-5 {
-      padding-inline: calc(var(--spacing) * 5);
-    }
     .xl\:px-8 {
       padding-inline: calc(var(--spacing) * 8);
     }
@@ -1150,12 +1143,6 @@
     }
     .xl\:px-40 {
       padding-inline: calc(var(--spacing) * 40);
-    }
-    .xl\:py-3 {
-      padding-block: calc(var(--spacing) * 3);
-    }
-    .xl\:py-5 {
-      padding-block: calc(var(--spacing) * 5);
     }
     .xl\:py-12 {
       padding-block: calc(var(--spacing) * 12);
@@ -1176,6 +1163,9 @@
     }
     .xl\:text-22 {
       font-size: var(--text-22);
+    }
+    .xl\:text-28 {
+      font-size: var(--text-28);
     }
     .xl\:text-38 {
       font-size: var(--text-38);
@@ -1250,21 +1240,6 @@
   inherits: false;
   initial-value: 0;
 }
-@property --tw-scale-x {
-  syntax: "*";
-  inherits: false;
-  initial-value: 1;
-}
-@property --tw-scale-y {
-  syntax: "*";
-  inherits: false;
-  initial-value: 1;
-}
-@property --tw-scale-z {
-  syntax: "*";
-  inherits: false;
-  initial-value: 1;
-}
 @property --tw-rotate-x {
   syntax: "*";
   inherits: false;
@@ -1331,10 +1306,6 @@
   syntax: "<length-percentage>";
   inherits: false;
   initial-value: 100%;
-}
-@property --tw-leading {
-  syntax: "*";
-  inherits: false;
 }
 @property --tw-font-weight {
   syntax: "*";
@@ -1438,15 +1409,27 @@
   syntax: "*";
   inherits: false;
 }
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
       --tw-translate-x: 0;
       --tw-translate-y: 0;
       --tw-translate-z: 0;
-      --tw-scale-x: 1;
-      --tw-scale-y: 1;
-      --tw-scale-z: 1;
       --tw-rotate-x: initial;
       --tw-rotate-y: initial;
       --tw-rotate-z: initial;
@@ -1462,7 +1445,6 @@
       --tw-gradient-from-position: 0%;
       --tw-gradient-via-position: 50%;
       --tw-gradient-to-position: 100%;
-      --tw-leading: initial;
       --tw-font-weight: initial;
       --tw-outline-style: solid;
       --tw-blur: initial;
@@ -1488,6 +1470,9 @@
       --tw-backdrop-saturate: initial;
       --tw-backdrop-sepia: initial;
       --tw-duration: initial;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-scale-z: 1;
     }
   }
 }

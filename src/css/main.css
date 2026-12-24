@@ -14,6 +14,7 @@
   --text-28: 28px;
   --text-12: 12px;
   --text-51: 51px;
+  --text-13: 13px;
 }
 ::selection {
   @apply bg-action text-neutral-100;
