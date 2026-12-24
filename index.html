@@ -391,9 +391,7 @@
               Get exclusive promotions & updates straight to your inbox.
             </p>
           </div>
-          <form
-            class="flex flex-col justify-center gap-4 md:flex-col md:p-10 xl:flex-row"
-          >
+          <form class="flex flex-col gap-4 md:flex-col md:p-10 xl:flex-row">
             <input
               type="text"
               class="rounded-20 bg-white px-5 py-4 lg:h-15 xl:border-0"
@@ -457,10 +455,10 @@
             Join our weekly digest
           </h2>
           <p>Get exclusive promotions & updates straight to your inbox.</p>
-          <form class="flex flex-col gap-4 xl:flex-row">
+          <form class="flex w-full flex-col gap-4 md:flex-row">
             <input
               type="text"
-              class="rounded-20 w-full bg-white px-5 py-4 text-neutral-950 lg:h-15 xl:border-0"
+              class="rounded-20 w-full bg-white px-5 py-4 text-neutral-950 md:w-fit xl:h-15 xl:border-0"
               type="email"
               name="email"
               aria-label="Email for weekly digest"
@@ -469,7 +467,7 @@
             />
             <button
               type="submit"
-              class="bg-action rounded-20 flex items-center justify-center gap-3 px-12 py-4 text-base font-semibold text-neutral-100 md:px-15 xl:-ml-10"
+              class="bg-action rounded-20 flex w-full items-center justify-center gap-3 px-12 py-4 text-base font-semibold text-neutral-100 md:-ml-10 md:w-fit md:px-15"
             >
               <img src="/assets/icons/EnvelopeSimple.svg" alt="" />
               Subscribe
@@ -489,7 +487,7 @@
       aria-label="Back to hero"
       class="bg-action hover:bg-action/15 fixed right-8 bottom-8 z-[99999] hidden size-12 items-center justify-center rounded-full text-2xl font-bold text-white transition-all duration-300 hover:scale-110"
     >
-      ↑
+      <span class="text-3xl">↑</span>
     </button>
   </body>
 </html>
