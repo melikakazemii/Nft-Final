@@ -32,7 +32,7 @@ const renderCreator = function (creator) {
             class="font-worksans-sans bg-[#3B3B3B] xl:size-60 rounded-20 bg-secondary relative flex items-center gap-5 p-5 max-xl:nth-[n+7]:hidden max-md:nth-[n+6]:hidden xl:flex-col xl:text-center"
           >
             <span
-              class="bg-darkgray text-span font-sapacemono text-center absolute rounded-full text-base size-7.5 left-3 top-3"
+              class="bg-darkgray text-span font-sapacemono text-center absolute flex items-center justify-center rounded-full text-base size-7.5 left-3 top-3"
             >${creator.id}</span>
             <img
               src="${creator.image}"

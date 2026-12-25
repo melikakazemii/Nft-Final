@@ -13,12 +13,12 @@
   <body
     class="bg-darkgray scroll-behavior: smooth selection:bg-action m-0 p-0 transition-all duration-300 selection:text-neutral-100"
   >
-    <header id="sticky-header" class="font-worksans-sans relative w-full">
+   <header id="sticky-header" class="font-worksans-sans relative w-full">
       <div
         class="flex flex-wrap items-center justify-between px-8 py-4 lg:flex-nowrap lg:px-14 lg:py-5"
       >
         <a
-          href="#"
+          href="index.html"
           id="logo"
           class="font-spacemono-space flex flex-row items-center gap-2.5 font-bold whitespace-nowrap"
           ><img src="/assets/icons/Storefront.png" class="size-8" />
@@ -41,22 +41,22 @@
         >
           <a
             href="#Discover-nft"
-            class="hover:bg-action active:bg-action rounded-20 px-5 py-3"
+            class="hover:bg-action/75 active:bg-action rounded-20 px-5 py-3 duration-300"
             >Marketplace</a
           >
           <a
             href="#top-creators"
-            class="hover:bg-action active:bg-action rounded-20 px-5 py-3"
+            class="hover:bg-action/75 active:bg-action rounded-20 px-5 py-3 duration-300"
             >Rankings</a
           >
           <a
             href="#How-works"
-            class="hover:bg-action active:bg-action rounded-20 px-5 py-3"
+            class="hover:bg-action/75 active:bg-action rounded-20 px-5 py-3 duration-300"
             >Connect a wallet</a
           >
           <a
-            href="#"
-            class="hover:bg-action active:bg-action bg-action rounded-20 flex flex-row gap-3 px-5 py-3"
+            href="login.html"
+            class="hover:bg-action/75 active:bg-action bg-action rounded-20 flex flex-row gap-3 px-5 py-3 duration-300"
           >
             <img src="/assets/icons/User.svg" class="size-5" />
             <span>Sign Up</span>
@@ -64,48 +64,54 @@
         </nav>
       </div>
     </header>
-    <main class="font-worksans-sans mx-auto">
+    <main class="font-worksans-sans  mx-auto">
       <section
         id="hero-login"
-        class="grid items-center md:grid-cols-2 md:gap-10"
+        class="grid items-start justify-start md:grid-cols-2 md:gap-x-15"
       >
-        <img src="public/assets/img/Image Placeholderrs.png" alt="" />
-        <article id="" class="flex flex-col gap-10 px-8 pt-8 md:px-18">
-          <h2 class="xl:text-51 text-38 font-bold text-neutral-50">
+        <img
+          src="public/assets/img/Image Placeholderrs.png"
+          alt=""
+          class="h-65 w-full object-cover xl:h[690px]   md:h-full"
+        />
+        <article id="" class="flex flex-col gap-10 px-8 pt-8 md:pt-20">
+          <div class="flex flex-col justify-start gap-3">
+          <h2 class="xl:text-51 text-32 font-bold text-neutral-50">
             Create account
           </h2>
-          <p class="xl:text-22 text-base text-neutral-200">
-            Welcome! enter your details and start creating, collecting and
+          <p class="xl:text-xl text-base text-neutral-200">
+            Welcome! enter your details and start <br> collecting and
             selling NFTs.
           </p>
-
+</div>
           <form id="signup-form" class="flex flex-col gap-5">
-            <div class="grid gap-3.75">
-              <div class="rounded-20">
-                <label class="rounded-20 flex gap-3 bg-white px-5 py-4">
-                  <img src="public/assets/icons/User.svg" alt="" />
-                  <input
-                    id="username"
-                    type="text"
-                    name="username"
-                    placeholder="Username"
-                    aria-label="Username"
-                    aria-describedby="name-feedback"
-                    autocomplete="username"
-                    minlength="3"
-                    required
-                  />
-                </label>
+            
+              <div class=" flex items-center flex-row gap-x-4">
+                <img src="public/assets/icons/User.svg" alt="" class="absolute " />
+                <input
+                  class="w-full bg-white xl:w-85  px-5 py-4 rounded-20"
+                  id="username"
+                  type="text"
+                  name="username"
+                  placeholder="Username"
+                  aria-label="Username"
+                  aria-describedby="name-feedback"
+                  autocomplete="username"
+                  minlength="3"
+                  required
+                />
+
                 <p
                   id="name-feedback"
                   class="text-sm text-red-300"
                   aria-live="polite"
                 ></p>
               </div>
-              <div class="rounded-20">
-                <label class="rounded-20 flex gap-3 bg-white px-5 py-4">
-                  <img src="public/assets/icons/EnvelopeSimple.svg" alt="" />
+              <div class=" flex gap-3 items-center ">
+               
+                  <img src="public/assets/icons/EnvelopeSimple.svg" alt="" class="absolute"/>
                   <input
+                  class=" bg-white rounded-20 xl:w-85 px-5 py-4 w-full"
                     id="email"
                     type="email"
                     name="email"
@@ -115,17 +121,18 @@
                     autocomplete="email"
                     required
                   />
-                </label>
+                
                 <p
                   id="email-feedback"
                   class="text-sm text-red-300"
                   aria-live="polite"
                 ></p>
               </div>
-              <div class="rounded-20">
-                <label class="rounded-20 flex gap-3 bg-white px-5 py-4">
-                  <img src="public/assets/icons/LockKey.svg" alt="" />
+              <div class=" flex gap-3  items-center ">
+               
+                  <img src="public/assets/icons/LockKey.svg" alt=""  class="absolute" />
                   <input
+                   class=" bg-white rounded-20 px-5 xl:w-85 py-4 w-full"
                     id="password"
                     type="password"
                     name="password"
@@ -136,17 +143,18 @@
                     minlength="6"
                     required
                   />
-                </label>
+              
                 <p
                   id="password-feedback"
                   class="text-sm text-red-300"
                   aria-live="polite"
                 ></p>
               </div>
-              <div class="rounded-20">
-                <label class="rounded-20 flex gap-3 bg-white px-5 py-4">
-                  <img src="public/assets/icons/LockKey.svg" alt="" />
+              <div class=" flex gap-3  items-center ">
+            
+                  <img src="public/assets/icons/LockKey.svg" alt="" class="absolute"/>
                   <input
+                   class=" bg-white rounded-20 px-5 xl:w-85 py-4 w-full"
                     id="confirm-password"
                     type="password"
                     name="confirmPassword"
@@ -156,7 +164,7 @@
                     autocomplete="new-password"
                     required
                   />
-                </label>
+              
                 <p
                   id="confirm-feedback"
                   class="text-sm text-red-300"
@@ -165,10 +173,10 @@
               </div>
             </div>
             <button
-              class="rounded-20 action bg-action w-full py-4 disabled:opacity-60"
+              class="rounded-20  bg-action w-full py-4 xl:w-85 text-white font-semibold text-base"
               type="submit"
             >
-              Create account
+              Create account 
             </button>
             <p
               id="name-feedback"
@@ -179,21 +187,23 @@
         </article>
       </section>
     </main>
-    <footer class="bg-secondery mx-auto w-full bg-cover py-10">
-      <div class="grid items-start gap-8 px-8 pt-10 md:px-18 xl:grid-cols-3">
+     <footer class="bg-secondery mx-auto w-full bg-cover py-10">
+      <div
+        class="mx-auto grid items-start gap-y-8 px-8 pt-10 md:px-18 md:ring-offset-taupe-400 xl:max-w-7xl xl:grid-cols-3"
+      >
         <div
           class="font-worksans-sans flex flex-col gap-8 text-base text-neutral-300"
         >
           <a
             href="#"
             id="logo"
-            class="font-spacemono-space flex flex-row items-center gap-2.5 font-bold whitespace-nowrap"
+            class="font-spacemono-space flex cursor-text flex-row items-center gap-2.5 font-bold whitespace-nowrap hover:text-shadow-neutral-400"
             ><img src="/assets/icons/Storefront.png" class="size-8" />
             <h2 class="font-sapacemono text-white">NFT Marketplace</h2></a
           >
           <p>NFT marketplace UI created with Anima for Figma.</p>
           <p>Join our community</p>
-          <div class="flex gap-2.5">
+          <div class="flex cursor-pointer gap-2.5">
             <a href="https://discord.com/invite/eQxkYTNxSp"
               ><img
                 src="public/assets/icons/DiscordLogo.svg"
@@ -209,11 +219,16 @@
           </div>
         </div>
         <div
-          class="font-worksans-sans flex flex-col gap-8 text-base text-neutral-300 xl:items-center"
+          class="font-worksans-sans flex cursor-pointer flex-col gap-8 text-base text-neutral-300 xl:items-center"
         >
-          <h2 class="font-sapacemono text-22 font-bold text-white">Explore</h2>
-          <a href="#marketplace">Marketplace</a><a href="#rankings">Rankings</a
-          ><a href="how-it-works">Connect a wallet</a>
+          <h2 class="font-sapacemono text-22 font-bol cursor-text text-white">
+            Explore
+          </h2>
+          <a href="#marketplace" class="hover:text-neutral-100">Marketplace</a>
+          <a href="#rankings" class="hover:text-neutral-100">Rankings</a>
+          <a href="#how-it-works" class="hover:text-neutral-100"
+            >Connect a wallet</a
+          >
         </div>
         <div
           class="font-worksans-sans flex flex-col items-start justify-start gap-8 text-base text-neutral-300"
@@ -225,7 +240,7 @@
           <form class="flex w-full flex-col gap-4 md:flex-row">
             <input
               type="text"
-              class="rounded-20 w-full bg-white px-5 py-4 text-neutral-950 md:w-[425px] xl:border-0"
+              class="rounded-20 w-full bg-white px-5 py-4 text-neutral-950 md:w-fit xl:border-0"
               type="email"
               name="email"
               aria-label="Email for weekly digest"
@@ -234,7 +249,7 @@
             />
             <button
               type="submit"
-              class="bg-action rounded-20 flex items-center justify-center gap-3 px-12 py-4 text-base font-semibold text-neutral-100 md:-ml-50 md:px-15 xl:-ml-10"
+              class="bg-action hover:border-active rounded-20 flex w-full cursor-pointer items-center justify-center gap-3 px-12 py-4 text-base font-semibold text-neutral-100 duration-300 hover:border-2 md:absolute md:mx-50 md:w-fit md:px-15"
             >
               <img src="/assets/icons/EnvelopeSimple.svg" alt="" />
               Subscribe
@@ -243,7 +258,7 @@
         </div>
       </div>
       <p
-        class="text-12 md:text-13 border-secondery mt-7.5 border-t px-8 pt-5 text-neutral-200 md:mt-12.25 md:px-18 lg:mt-7.5"
+        class="border-span text-12 md:text-13 mx-auto mt-7.5 border-t px-8 pt-5 text-neutral-200 md:mt-12.25 md:px-18 lg:mt-7.5 xl:max-w-7xl"
       >
         Ⓒ NFT Market. Use this template freely.
       </p>

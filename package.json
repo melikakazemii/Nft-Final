@@ -4,7 +4,6 @@
   "description": "",
   "license": "Unelicense",
   "type": "module",
-  "main": "script.js",
   "author": "MelikaKazemi",
   "scripts": {
     "watch:tw": "npx @tailwindcss/cli -i src/css/main.css -o src/css/style.css --watch",
